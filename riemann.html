@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Riemann Hypothesis Resources — Taylor Dupuy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Taylor Dupuy">
+<link rel="stylesheet" href="style.css">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P1DXN6JXFK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-P1DXN6JXFK');
+</script>
+</head>
+<body>
+
+<p><a href="index.html">&larr; Taylor Dupuy</a></p>
+
+<h1>Riemann Hypothesis Resources</h1>
+<p><em>Last updated: 1 December 2026</em></p>
+
+<p>
+I am personally following Michael Rubinstein's and Robin Zhang's notes on the proof.
+I'm putting this page up at the request of people who liked the notes my agents generated.
+</p>
+
+<h2>Start here</h2>
+
+<ul>
+<li>Michael Rubinstein, <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf">An outline of the shortened proof of the Riemann Hypothesis</a> (45 pp., v1.5, 27 November 2026) &mdash; the short one, on the shorter rewrite.</li>
+<li>Michael Rubinstein, <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf">The Alp&ouml;ge&ndash;Claude proof of the Riemann hypothesis explained for the Riemann zeta function</a> (265 pp., v2, 22 November 2026) &mdash; the long one, on the original archive. Both are on <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/">his page</a>.</li>
+<li>Robin Zhang, <a href="https://hexagonmath.org/2611.00809">A preliminary note on Alp&ouml;ge's proposed proof of the generalized Riemann hypothesis</a> (Hexagon, v2, 76 pp.).</li>
+</ul>
+
+<h2>Our AI-generated manuscripts</h2>
+
+<p>These were written by AI agents working for me. They are reading aids, not an independent verification. Please email me with comments, corrections and suggestions and I will fold them in. Sources, Lean and records are in <a href="https://tdupu.github.io/riemann-public/">riemann-public</a>.</p>
+
+<ul>
+<li><a href="https://tdupu.github.io/riemann-public/riemann-book.pdf">Notes on Alp&ouml;ge's Proof of the Riemann Hypothesis</a> (21 November 2026) &mdash; on the original Lean archive.</li>
+<li><a href="https://tdupu.github.io/riemann-public/grh-compact.pdf">The Compact Lean Argument for Dirichlet GRH</a> (working draft, 27 November 2026) &mdash; on the compact edition of the shorter rewrite.</li>
+<li><a href="https://tdupu.github.io/riemann-public/hilbert-polya-deninger.pdf">The Approach to the Riemann Hypothesis via Hilbert&ndash;P&oacute;lya Operators and Deninger Cohomology Theories</a> &mdash; an overview of the theory everyone thought would lead to a proof but didn't, with some incomplete <a href="https://github.com/tdupu/riemann-public/tree/main/lean">Lean</a>.</li>
+</ul>
+
+<h2>The proof and its verification</h2>
+
+<ul>
+<li><a href="https://alpo.ge/remark.pdf">Alp&ouml;ge's statement</a> (20 November 2026) and his <a href="https://alpo.ge/lean.tar.gz.part01">original Lean archive</a> (14 parts).</li>
+<li>Luke Sernau, Anthropic colleagues and Claude, <a href="https://github.com/lsernau/grh-lean">grh-lean</a> (25 November 2026) &mdash; a shorter rewrite of the same five theorems, in a readable edition (about 300,000 lines) and a compact edition (about 76,000 lines).</li>
+<li><a href="https://github.com/leanprover-community/riemann-hypothesis">leanprover-community/riemann-hypothesis</a> &mdash; the community repository; <code>main</code> carries the readable edition, the <code>original</code> branch preserves the first archive.</li>
+<li><a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">Lean verification of the Riemann Hypothesis</a> &mdash; joint statement by the Lean FRO and the Mathlib Initiative certifying the statement and proof of RH.</li>
+<li>Andrew Sutherland's verification records: <a href="https://math.mit.edu/~drew/grh/">original archive</a> and <a href="https://math.mit.edu/~drew/shortgrh/">shorter rewrite</a>.</li>
+<li><a href="https://photos.proofsandreasons.io/wright/alp-replay.json">A full replay of all 175,187 modules through Lean's kernel</a>, by Simon DeDeo.</li>
+<li>Michael Rubinstein's Lean checks: <a href="https://mrubinst.github.io/grh-lean-verification/">original archive</a> and <a href="https://mrubinst.github.io/grh-lean-compact-check/">compact edition</a>.</li>
+<li>Bartosz Naskr&#281;cki, <a href="https://nasqret.github.io/riemann-rev/">riemann-rev</a> (<a href="https://github.com/nasqret/riemann-rev">GitHub</a>) &mdash; a dashboard of who has checked what, with a write-up of the compact proof; and his <a href="https://github.com/nasqret/riemann-proof-atlas">riemann-proof-atlas</a>, an interactive map of the Lean proof.</li>
+</ul>
+
+<h2>Extensions to totally real and CM fields</h2>
+
+<ul>
+<li>Axiom Math, <a href="https://github.com/AxiomMath/erh-totally-real">erh-totally-real</a> (Lean, 29 November 2026; paper on <a href="https://hexagonmath.org/2611.01389v1">Hexagon</a>) &mdash; the Riemann hypothesis for Dedekind zeta functions of totally real and CM fields, conditional on three published theorems taken as axioms.</li>
+<li>Baiying Liu, with Joseph Richey, <a href="https://github.com/liubaiying101/riemann-hypothesis-totally-real-CM">Extended Riemann Hypothesis for Dedekind zeta functions of totally real and CM fields</a> (Lean) &mdash; the same result, conditional on two literature axioms (a Brumer&ndash;Stark-type statement and a Dasgupta&ndash;Kakde statement).</li>
+</ul>
+
+<h2>Expositions and discussion</h2>
+
+<ul>
+<li>Paul Nelson, <a href="https://ultronozm.github.io/grh-workbook/">GRH via exercises</a> &mdash; the proof as a sequence of AI-drafted exercise sheets.</li>
+<li><a href="https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/">G.R.H. Polymath</a> (guest post by Sahay, Sawin and Silberman on Terry Tao's blog) and its <a href="https://rh-polymath.zulipchat.com/">Zulip</a> &mdash; the project to obtain a human-readable proof.</li>
+<li>Frank Calegari, <a href="https://galoisrepresentations.org/2026/11/23/initial-thoughts-on-rh/">initial thoughts</a> and <a href="https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/">bounds on K-groups and reducible modularity lifting</a> &mdash; on the arithmetic inputs of the original proof (the shorter proof is reported to avoid them).</li>
+<li>&Aacute;lvaro Lozano-Robledo, <a href="https://www.mathandcobb.org/rh-claims/">RH claims</a> &mdash; a link page for the recent claims.</li>
+<li><a href="https://www.nature.com/articles/d41586-026-03812-7">Nature news report</a> and <a href="https://www.quantamagazine.org/updates/transformation/">Quanta's running updates</a>.</li>
+<li>Ravi Vakil, <a href="https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/">announcement of A. M. Masullo's draft</a> &mdash; a separate claimed proof of GRH, not related to Alp&ouml;ge's.</li>
+</ul>
+
+<h2>More AI-generated manuscripts I haven't checked</h2>
+
+<ul>
+<li>Ye Yu, <a href="https://github.com/sdyy1990/riemann-hypothesis/blob/main/GRH_Proof_EN.pdf">GRH proof skeleton</a> &mdash; 52 pp., LLM-generated; pointed to by <a href="https://x.com/jdlichtman/status/2126499710982877225">Jared Duker Lichtman</a>.</li>
+<li>Jos&eacute; Brox, <a href="https://github.com/JoseBrox/GRH_distillation">GRH_distillation</a> (with a short guide) &mdash; follows the shorter rewrite; incomplete by its own account.</li>
+<li>Jimmie Adriazola, <a href="https://github.com/jimjamzola/RH-Alpoge-Reconstruction">RH-Alpoge-Reconstruction</a> &mdash; three conditional manuscripts (73, 117 and 293 pp.).</li>
+<li>Ishaan Dixit, <a href="https://github.com/ishaan2006/rh-lean-reproduction">rh-lean-reproduction</a> &mdash; Parts I and II, a conventional account of the analytic reduction.</li>
+<li>Brian Kramer, <a href="https://zenodo.org/records/24433694">Unpacking Alp&ouml;ge's Proof of the Riemann Hypothesis</a> (Zenodo).</li>
+<li>Baiying Liu, <a href="https://hexagonmath.org/2611.01134v1">604 pp.</a> and <a href="https://hexagonmath.org/2611.01218v1">698 pp.</a> written accounts (Hexagon).</li>
+<li>J. Seo, <a href="https://github.com/gww1261/grh-monograph">GRH monograph</a>, Papers I&ndash;V (661 pp.).</li>
+<li>L. Wang, <a href="https://hexagonmath.org/2611.01479v1">From Theta Lifts to the Proof of GRH</a> (284 pp.).</li>
+<li>H. Nashida, <a href="https://zenodo.org/records/24685460">guidebook to the shorter proof</a> (Zenodo).</li>
+<li>M. Bolan, <a href="https://github.com/mjtb49/GRH">GRH</a> &mdash; a Codex-generated manuscript from the shortened Lean.</li>
+<li>D. Di, <a href="https://drdmath.github.io/grh/">grh</a>.</li>
+</ul>
+
+<hr>
+<p class="footer">AI agents helped compile this page.</p>
+
+</body>
+</html>
